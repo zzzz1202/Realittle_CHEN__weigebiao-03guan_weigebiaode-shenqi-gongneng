@@ -1,0 +1,16 @@
+{
+  "name": "维格表-03关 维格表的“神奇”功能",
+  "description": "",
+  "version": "5.0.2",
+  "main": "main",
+  "input": "src",
+  "output": "out",
+  "schema": {
+    "url": "https://surfer-modelling.cleword.cn/schema"
+  },
+  "system": {
+    "name": "Surfer",
+    "url": "https://surfer.cleword.cn/#/system"
+  },
+  "cover": "https://static.cleword.cn/uploads/5d4746d7/iUNF-x2Nir5rpsz_4GzLi.webp.png"
+}
